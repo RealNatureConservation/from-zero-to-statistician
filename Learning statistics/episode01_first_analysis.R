@@ -45,6 +45,7 @@ mean(test_scores)   # -> 77.8
 # the 1974 Motor Trend magazine.
 
 head(mtcars)    # first 6 rows: each row = a car, each column = a variable
+tail(mtcars, 10)
 str(mtcars)     # structure: 32 observations (rows) of 11 variables (columns)
 nrow(mtcars)    # number of rows    -> 32
 ncol(mtcars)    # number of columns -> 11
