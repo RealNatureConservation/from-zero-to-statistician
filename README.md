@@ -1,2 +1,2 @@
 # from-zero-to-statistician
-This repository is designed for individuals from the natural sciences, social sciences, health, and other scientific fields who have no prior background in math, programming, or coding to learn R for statistics. The goal is to guide complete beginners on their path to becoming confident statisticians.
+A beginner-friendly guide to learning R for statistical analysis. Designed for students and researchers across the natural sciences, social sciences, health, and beyond, this repository assumes zero prior background in mathematics, programming, or coding—taking you step-by-step from your first line of code to confident data analysis. The goal is to guide complete beginners on their path to becoming confident statisticians.
