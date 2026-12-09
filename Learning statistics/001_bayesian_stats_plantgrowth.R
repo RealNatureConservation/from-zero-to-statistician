@@ -50,7 +50,7 @@ likelihood = dbinom(x = y, size = n, prob = theta_grid)
 unstandardized_posterior = prior * likelihood
 posterior = unstandardized_posterior / sum(unstandardized_posterior) # Normalizing constant to create 'c'
 
-# -- 4. Plot all thrtee curves to see the uncertainty shrink!
+# -- 4. Plot all three curves to see the uncertainty shrink!
 plot(theta_grid, posterior / max(posterior), 
      type = "l", lwd = "3", col = "steelblue", 
      xlab = "Proportion of households switching wells (theta)", 
